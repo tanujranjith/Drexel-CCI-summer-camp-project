@@ -1,413 +1,144 @@
-    <!DOCTYPE html>
-    <html>
-    <head>
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width">
-      <link href="style.css" rel="stylesheet" type="text/css" />
-
-      <style>
-      @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
-      </style>
-
-      <style>
-
-        nav {
-          display: flex;
-          position: fixed;
-          /*background: #1f4959;*/
-          width: 100%;
-          text-align: center;
-
-
-        }
-        
-        #green-box3 {
-          flex-direction: column;
-          text-align: center;
-          width: 100%;
-          height: 100vh;
-          justify-content: center;
-          color: saddlebrown;
-        }
-
-        ul.nav-list {
-          display: flex;
-          justify-content: flex-end;
-          list-style-type: none;
-          margin: 0 4rem;
-          text-align: center;
-          text-decoration: none;
-        }
-
-        ul.nav-list li {
-          display: flex;
-        }
-
-        ul.nav-list a {
-          display: block;
-          font-size: 1.8rem;
-          padding: 2rem;
-          color: saddlebrown;
-          text-decoration: none;
-          list-style-type: none;
-        }
-
-        ul.nav-list a:hover {
-          color: white;
-          text-shadow: none;
-          animation: shake 0.82s cubic-bezier(.36,.07,.19,.97) both;
-          transform: translate3d(0, 0, 0);
-          backface-visibility: hidden;
-          perspective: 1000px;}
-          @keyframes shake {
-          10%, 90% {
-            transform: translate3d(-1px, 0, 0);
-          }
-
-          20%, 80% {
-            transform: translate3d(2px, 0, 0);
-          }
-
-          30%, 50%, 70% {
-            transform: translate3d(-4px, 0, 0);
-          }
-
-          40%, 60% {
-            transform: translate3d(4px, 0, 0);
-          }
-          
-        }
-      </style>
-    </head>
-
-
-
-
-    <body id="grad1" style="background-color:beige;">
-      <!-- navigation bar -->
-      <nav id="navbar">
-        <ul class="nav-list">
-          <li>
-            <a href="index.html">Home</a>
-          </li>
-          <li>
-          <a href="about.html">About</a>
-          </li>
-          <li>
-            <a href="donate.html">Donate</a>
-          </li>
-
-
-
-
-
-
-        </ul>
-      </nav>
-      <!-- welcome section -->  
-
-
-     
-
-
-        <script>
-          function scrollToSection() {
-            document.querySelector('#target-section').scrollIntoView({ behavior: 'smooth' });
-          }
-        </script>
-
-        <br><br><br><br><br><br><br><br><br>
-
-
-
-
-
-        <style>
-          #green-box3 {
-            flex-direction: column;
-            text-align: center;
-            width: 100%;
-            height: 400px;
-            justify-content: center;
-            background-color: saddlebrown;
-          }
-          #green-box3 h2 {
-            color: beige;
-          }
-        
-          h2 {
-            color: saddlebrown;
-          }
-          h1 {
-            color: saddlebrown;
-          }
-          h3 {
-            color: saddlebrown;
-          }
-          .scroll-button {
-            display: inline-block;
-            padding: 10px 20px;
-            background-color: #007bff;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-          }
-          .scroll-button:hover {
-            background-color: #0056b3;
-          }
-
-          .missionyap{
-            padding-left: 180px;
-            padding-right: 180px;
-
-          }
-          .ppl{
-            padding-left: 230px;
-            
-          }
-        </style>
-
-       <section id="green-box2">
-
-        <h1>About Us</h1>
-
-        <br>
-        <br>
-        <br>
-        <h3>
-          Meet the creators, the innoVaToRs!
-        </h3>
-        <br>
-        <br>
-
-        <table class="ppl">
-          <tr>
-            <th>
-              <image style="border-radius: 50%;"src="IMG_0020.jpg"  width="250" height="300">
-                <br>
-                <br>
-                <h2>Rahul</h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <image style="border-radius: 50%;" src="IMG_0019.jpg" width="250" height="300">
-                <br>
-                <br>
-                <h2>Vish</h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <image style="border-radius: 50%;" src="IMG_0021.jpg" width="250" height="300">
-                <br>
-                <br>
-                <h2>Tanuj</h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <h2>
-
-              </h2>
-            </th>
-            <th>
-              <image style="border-radius: 50%;" src="IMG_0022.jpg" width="250" height="300">
-                <br>
-                <br>
-                <h2>Ray</h2>
-
-            </th>
-          </tr>
-        </table>
-      </section>
-    <!--
-      </section>
-    -->
-
-        <section id="green-box3">
-          
-          <br>
-          <br>
-          <br>
-          <br>
-          <h2>Our Mission</h2>
-           <br>   <br>   <br>
-          <h2>Our mission to raise awareness about endangered mammals is all about educating people on their importance and the need for conservation. By shedding light on their struggles, we hope to inspire a sense of responsibility and urgency to protect these animals and their habitats. Through greater awareness and collective action, we can ensure a future where endangered mammals thrive, helping to safeguard our natural world. </h2 >
-
-
-        </section>
-
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Endangered Mammals Worldwide</title>
+  <link rel="icon" href="favicon.ico">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f7f6ec;
+      color: #202a21;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+
+    .about-wrap {
+      width: min(100% - 2rem, 68rem);
+      margin: 0 auto;
+    }
+
+    .about-nav { border-bottom: 1px solid #daddcf; }
+
+    .about-nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.25rem;
+      margin-block: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .about-nav a {
+      display: block;
+      padding: 0.75rem 0;
+      color: #33553b;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .about-nav a:hover,
+    .about-nav a[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    main { padding: clamp(1.5rem, 5vw, 4rem) 0; }
+
+    .about-hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      overflow: hidden;
+      border-radius: 1rem;
+      background: #203c2b;
+      color: #ffffff;
+    }
+
+    .about-mission {
+      align-self: center;
+      padding: clamp(1.5rem, 5vw, 4rem);
+    }
+
+    h1, h2 { margin: 0; line-height: 1.1; }
+
+    h1 {
+      font: 500 clamp(2.75rem, 6vw, 5rem)/1.02 Georgia, serif;
+      letter-spacing: -0.035em;
+    }
+
+    .about-mission h2 { margin-top: 1.25rem; font-size: 1.1rem; }
+    .about-mission p { max-width: 42ch; margin: 0.5rem 0 0; color: #e2ebde; }
+
+    .about-hero img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 17rem;
+      object-fit: cover;
+    }
+
+    .about-team { margin-top: clamp(2rem, 5vw, 3.5rem); }
+    .about-team h2 { font: 500 clamp(1.75rem, 4vw, 2.4rem)/1.1 Georgia, serif; }
+    .about-team p { margin: 0.5rem 0 1rem; color: #4a564c; }
+
+    .team-list {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.75rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .team-list li {
+      padding: 0.9rem 1rem;
+      border: 1px solid #daddcf;
+      border-radius: 0.5rem;
+      background: #ffffff;
+      font-weight: 650;
+    }
+
+    @media (max-width: 42rem) {
+      .about-hero { grid-template-columns: 1fr; }
+      .about-hero img { height: 12rem; min-height: 0; }
+      .team-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <nav class="about-nav" aria-label="Main navigation">
+    <ul class="about-wrap">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="donate.html">Donate</a></li>
+    </ul>
+  </nav>
+  <main class="about-wrap">
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="about-mission">
+        <h1 id="about-title">About Us</h1>
+        <h2>Our mission</h2>
+        <p>We raise awareness about endangered mammals and the need to protect their habitats. By showing what these animals face, we hope to inspire people to help protect them.</p>
       </div>
-
-    </html>
+      <img src="Rhino.avif" alt="Rhinoceros" width="1440" height="960">
+    </section>
+    <section class="about-team" aria-labelledby="team-title">
+      <h2 id="team-title">Meet the innoVaToRs</h2>
+      <p>Team photos were removed for privacy reasons.</p>
+      <ul class="team-list">
+        <li>Rahul</li>
+        <li>Vish</li>
+        <li>Tanuj</li>
+        <li>Ray</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
