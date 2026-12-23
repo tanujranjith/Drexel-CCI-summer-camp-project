@@ -9,16 +9,44 @@
   <link href="style.css" rel="stylesheet" type="text/css" />
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Danfo&display=swap" rel="stylesheet">
   <style>
-    #background-video {
-      width: 100vw;
-      height: 100vh;
-      object-fit: cover;
-      position: fixed;
-      left: 0;
-      right: 0;
-      top: 0;
-      bottom: 0;
-      z-index: -1;
+    #green-box {
+      box-sizing: border-box;
+      position: relative;
+      align-items: center;
+      gap: 2rem;
+      height: auto;
+      min-height: 100svh;
+      padding: 6rem 1rem 3rem;
+      background-color: #233224;
+      background-image: linear-gradient(rgba(17, 29, 17, 0.58), rgba(17, 29, 17, 0.72)),
+        url("Rhino.avif");
+      background-position: center;
+      background-size: cover;
+    }
+
+    #green-box h1 {
+      max-width: 12ch;
+      font-size: clamp(2.5rem, 8vw, 5.2rem);
+      line-height: 1.05;
+      color: inherit;
+    }
+
+    .map-link {
+      padding: 0.75rem 1.25rem;
+      border: 1px solid currentColor;
+      border-radius: 4px;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .map-link:hover {
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    #navbar a:focus-visible,
+    .map-link:focus-visible {
+      outline: 2px solid white;
+      outline-offset: 3px;
     }
 
     #map-section {
@@ -46,122 +74,41 @@
     .africa { top: 60%; left: 50%; }
     .aussie { top: 73.3%; left: 68.0%; }
     
-    nav {
-      display: flex;
-      position: fixed;
-      /*background: #1f4959;*/
-      width: 100%;
-      text-align: center;
-
-
+    #navbar {
+      position: absolute;
+      inset: 0 0 auto;
     }
 
-    ul.nav-list {
-      display: flex;
-      justify-content: flex-end;
-      list-style-type: none;
-      margin: 0 4rem;
-      text-align: center;
-      text-decoration: none;
+    #navbar .nav-list {
+      margin: 0;
+      padding-inline: clamp(0.5rem, 4vw, 4rem);
     }
 
-    ul.nav-list li {
-      display: flex;
-    }
-
-    ul.nav-list a {
-      display: block;
-      font-size: 1.8rem;
-      padding: 2rem;
+    #navbar a {
+      padding: 0.9rem clamp(0.75rem, 2vw, 2rem);
       color: white;
-      text-decoration: none;
-      list-style-type: none;
+      font-size: clamp(1rem, 2vw, 1.8rem);
     }
 
-    ul.nav-list a:hover {
-      color: white;
-      text-shadow: none;
-      animation: shake 0.82s cubic-bezier(.36,.07,.19,.97) both;
-      transform: translate3d(0, 0, 0);
-      backface-visibility: hidden;
-      perspective: 1000px;}
-      @keyframes shake {
-      10%, 90% {
-        transform: translate3d(-1px, 0, 0);
-      }
-
-      20%, 80% {
-        transform: translate3d(2px, 0, 0);
-      }
-
-      30%, 50%, 70% {
-        transform: translate3d(-4px, 0, 0);
-      }
-
-      40%, 60% {
-        transform: translate3d(4px, 0, 0);
-      }
-
+    #navbar a:hover {
+      animation: none;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
 
-  <video id="background-video" autoplay loop muted poster="backgroundVideo.mp4">
-    <source src="backgroundVideo.mp4" type="video/mp4">
-  </video>
-
-  <!-- navigation bar -->
-  <nav id="navbar">
-    <ul class="nav-list">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="donate.html">Donate</a></li>
-    </ul>
-  </nav>
-
-  <!-- welcome section -->
-  <section id="green-box">
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <h1>Endangered </h1>
-    <br>
-    <br>
-    <br>
-    <h1>Mammals</h1>
-    <br>
-    <br>
-    <br>
-    <h1>Worldwide</h1>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <!-- css generated icon -->
-    <div id="wrapper">
-      <div id="wrapper-inner">
-        <div id="scroll-down">
-
-          <span class="arrow-down">
-          </span>
-          <span id="scroll-title">
-            Scroll down
-          </span>
-        </div>
-      </div>
-    </div>
+  <section id="green-box" aria-labelledby="home-title">
+    <nav id="navbar" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </nav>
+    <h1 id="home-title">Endangered Mammals Worldwide</h1>
+    <a class="map-link" href="#map-section">Explore by continent ↓</a>
   </section>
-
-
-  
 
   <!-- map section -->
   <section id="map-section">
@@ -172,7 +119,6 @@
 
     <img src="download (1)-fotor-2024072413477.png"  alt="globe" class="globe">
     <button class="country-button nAmerica" onclick="location.href='north-america.html'"><img src="destinationLogo.png" alt="HTML5 Icon" style="width:14px;height:14px;"> North America</button>
-</button>
     <button class="country-button sAmerica" onclick="location.href='south-america.html'"><img src="destinationLogo.png" alt="HTML5 Icon" style="width:14px;height:14px;"> South America</button>
     <button class="country-button europe" onclick="location.href='europe.html'"><img src="destinationLogo.png" alt="HTML5 Icon" style="width:14px;height:14px;"> Europe</button>
     <button class="country-button asia" onclick="location.href='asia.html'"><img src="destinationLogo.png" alt="HTML5 Icon" style="width:14px;height:14px;"> Asia</button>
